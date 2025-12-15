@@ -1,0 +1,86 @@
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+    height: 68px;
+    /* Netflix header height approx */
+    z-index: 100;
+    /* above everything */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition-timing-function: ease-in;
+    transition: all 0.5s;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 10%, rgba(0, 0, 0, 0));
+}
+
+.header.header--black {
+    background-color: #141414;
+}
+
+.header__contents {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 40px;
+}
+
+.header__logo {
+    position: fixed;
+    left: 20px;
+    width: 80px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.header__nav {
+    display: flex;
+    margin-left: 140px;
+    /* Space for logo */
+    gap: 20px;
+}
+
+.header__nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 14px;
+    /* font-weight: 500; */
+    transition: color 0.4s;
+}
+
+.header__nav a:hover {
+    color: #b3b3b3;
+}
+
+.header__secondary {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__icon {
+    cursor: pointer;
+}
+
+.header__avatar {
+    position: fixed;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .header__nav {
+        display: none;
+        /* Hide nav links on mobile for simplicity, or could make hamburger */
+    }
+
+    .header__logo {
+        width: 60px;
+    }
+}
